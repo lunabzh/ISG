@@ -1,0 +1,67 @@
+[
+  {
+    "device_id": "solar_node_01",
+    "timestamp": "2026-12-07T14:00:00Z",
+    "Up": 16.850,
+    "Ipmes": 0.310,
+    "Ub": 12.420,
+    "Ibmes": 0.280,
+    "Tbatt": 21.4,
+    "CmdLoad": 1,
+    "P_panel": 5.22,
+    "P_batt": 3.48,
+    "soc_percent": 76
+  },
+  {
+    "device_id": "solar_node_01",
+    "timestamp": "2026-12-07T14:02:00Z",
+    "Up": 17.524,
+    "Ipmes": 0.452,
+    "Ub": 12.510,
+    "Ibmes": 0.510,
+    "Tbatt": 21.8,
+    "CmdLoad": 1,
+    "P_panel": 7.92,
+    "P_batt": 6.38,
+    "soc_percent": 79
+  },
+  {
+    "device_id": "solar_node_01",
+    "timestamp": "2026-12-07T14:04:00Z",
+    "Up": 17.890,
+    "Ipmes": 0.520,
+    "Ub": 12.640,
+    "Ibmes": 0.580,
+    "Tbatt": 22.3,
+    "CmdLoad": 1,
+    "P_panel": 9.30,
+    "P_batt": 7.33,
+    "soc_percent": 82
+  },
+  {
+    "device_id": "solar_node_01",
+    "timestamp": "2026-12-07T14:06:00Z",
+    "Up": 14.120,
+    "Ipmes": 0.085,
+    "Ub": 12.580,
+    "Ibmes": -0.185,
+    "Tbatt": 22.5,
+    "CmdLoad": 1,
+    "P_panel": 1.20,
+    "P_batt": -2.33,
+    "soc_percent": 81
+  },
+  {
+    "device_id": "solar_node_01",
+    "timestamp": "2026-12-07T14:08:00Z",
+    "Up": 11.400,
+    "Ipmes": 0.010,
+    "Ub": 11.750,
+    "Ibmes": 0.000,
+    "Tbatt": 22.6,
+    "CmdLoad": 0,
+    "P_panel": 0.11,
+    "P_batt": 0.00,
+    "soc_percent": 20
+  }
+]

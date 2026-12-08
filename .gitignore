@@ -1,0 +1,19 @@
+# Dépendances lourdes (réinstallables via npm install)
+node_modules/
+
+# Dossiers de build / production Vite
+dist/
+dist-ssr/
+
+# Journaux et caches
+*.log
+npm-debug.log*
+.vite/
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.env
+.env.local
